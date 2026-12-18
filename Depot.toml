@@ -1,0 +1,17 @@
+# This file is maintained by 'depot'. Run 'depot add' or 'depot remove' to edit it.
+# The dependency arrays are top-level keys, so they must appear before [package].
+
+dependencies = [
+  "perl",
+  "libdpkg-perl",
+  "libtoml-tiny-perl",
+  "equivs",
+]
+
+build-dependencies = [
+  "devscripts",
+]
+
+[package]
+name = "depot"
+version = "0.2.0"
